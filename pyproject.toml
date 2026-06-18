@@ -1,0 +1,11 @@
+[project]
+name = "sovereign-band"
+version = "1.0.0"
+description = "Cryptographically audited multi-agent governance — Band of Agents Hackathon 2026"
+requires-python = ">=3.11"
+dependencies = [
+    "band-sdk[anthropic]",
+    "anthropic",
+    "python-dotenv",
+    "pyyaml",
+]
